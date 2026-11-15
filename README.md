@@ -17,8 +17,11 @@ This repository only holds the installers.
   the wrong place is moved (`при вет` → `привет`).
 - **Developer vocabulary.** Knows `JSON`, `DevOps`, `kubectl`, `nginx`… and Russian IT slang:
   `задеплоить`, `фича`, `пофиксить`.
-- **Undo.** `Backspace` right after a fix brings back what you typed, and the word is remembered.
-  Double `Shift` converts the last word or the selected text by hand.
+- **My words.** The «Мои слова…» menu item takes your own words — names, brands, slang (`Йцут` becomes
+  `Qwen`), words to leave alone (the login `ntcn` doesn't become «тест») and replacements (`спс` → `спасибо`).
+  The lists can be saved to a file and loaded on another computer, Mac or Windows.
+- **Undo.** `Backspace` right after a fix brings back what you typed. Undo the same word twice and it is
+  remembered. Double `Shift` converts the last word or the selected text by hand.
 - Click sound (several to choose from), off in chosen apps, starts at login. Everything is in the menu:
   the keyboard icon in the menu bar (Mac) or next to the clock (Windows). The menu is in Russian.
 
