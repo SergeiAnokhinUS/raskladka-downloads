@@ -1,69 +1,71 @@
-# Raskladka — автоматический переключатель раскладки
+# Raskladka — automatic keyboard layout switcher
 
-Набрал «ghbdtn» вместо «привет»? После пробела Raskladka сама исправит слово, переключит раскладку
-и щёлкнет звуком. Аналог Caramba / Punto Switcher для Mac и Windows. Работает без интернета
-и ничего никуда не отправляет.
+**English** · [Русский](README.ru.md)
 
-Здесь только установщики для скачивания.
+Typed `ghbdtn` when you meant `привет`? After the space, Raskladka fixes the word, switches the keyboard
+layout and plays a click. Like Caramba or Punto Switcher, for Mac and Windows: English ⇄ Russian.
+Works offline and never sends anything anywhere.
 
-## Что умеет
+This repository only holds the installers.
 
-- **Раскладка.** Слово, набранное не в той раскладке (русский ⇄ английский), исправляется после пробела
-  или Enter, раскладка переключается сама.
-- **Опечатки.** Одна очевидная опечатка исправляется: `првет` → `привет`, `ghdtn` → `привет`,
-  `keybaord` → `keyboard`.
-- **Пробелы.** Слипшиеся слова разрезаются (`приветкак` → `привет как`, `вдоме` → `в доме`), пробел не
-  на месте переносится (`при вет` → `привет`).
-- **Словарь разработчика.** Знает `JSON`, `DevOps`, `kubectl`, `nginx`… и IT-сленг: `задеплоить`,
-  `фича`, `пофиксить`, `апрув`.
-- **Отмена.** `Backspace` сразу после исправления возвращает то, что было набрано, и программа запоминает
-  слово. Двойной `Shift` — перевести последнее слово или выделенный текст вручную.
-- Звук при исправлении (на выбор), отключение в отдельных программах, автозапуск. Всё настраивается
-  в меню: значок клавиатуры в строке меню (Mac) или у часов (Windows).
+## What it does
 
-## Скачать
+- **Layout.** A word typed in the wrong layout (Russian ⇄ English) is fixed after Space or Enter, and the
+  layout switches by itself.
+- **Typos.** One obvious typo is fixed: `првет` → `привет`, `ghdtn` → `привет`, `keybaord` → `keyboard`.
+- **Spaces.** Words stuck together are split (`приветкак` → `привет как`, `inthe` → `in the`), a space in
+  the wrong place is moved (`при вет` → `привет`).
+- **Developer vocabulary.** Knows `JSON`, `DevOps`, `kubectl`, `nginx`… and Russian IT slang:
+  `задеплоить`, `фича`, `пофиксить`.
+- **Undo.** `Backspace` right after a fix brings back what you typed, and the word is remembered.
+  Double `Shift` converts the last word or the selected text by hand.
+- Click sound (several to choose from), off in chosen apps, starts at login. Everything is in the menu:
+  the keyboard icon in the menu bar (Mac) or next to the clock (Windows). The menu is in Russian.
 
-Открой [последний выпуск](../../releases/latest) и скачай файл для своего компьютера:
+## Download
 
-| Компьютер | Файл |
+Open the [latest release](../../releases/latest) and download the file for your computer:
+
+| Computer | File |
 |---|---|
-| Mac (Apple Silicon и Intel), macOS 13 и новее | `Raskladka-….dmg` |
-| Windows 10 (1803 и новее) или Windows 11 | `Raskladka-Setup-….exe` |
+| Mac (Apple Silicon and Intel), macOS 13 or later | `Raskladka-….dmg` |
+| Windows 10 (1803 or later) or Windows 11 | `Raskladka-Setup-….exe` |
 
-## Установить на Mac
+## Install on Mac
 
-1. Открой `.dmg` и перетащи **Raskladka** в папку «Программы».
-2. Открой Raskladka из «Программ». Если macOS напишет «Не удалось проверить…» — это нормально, программа
-   не из App Store: **Системные настройки → Конфиденциальность и безопасность → «Всё равно открыть»**.
-3. macOS попросит разрешить **Универсальный доступ** — включи переключатель рядом с Raskladka.
-   Без этого программа не видит, что ты печатаешь.
+1. Open the `.dmg` and drag **Raskladka** to the Applications folder.
+2. Open Raskladka from Applications. If macOS says it cannot verify the app — that's expected, it is not
+   from the App Store: **System Settings → Privacy & Security → Open Anyway**.
+3. macOS asks for **Accessibility** access — turn on the switch next to Raskladka. Without it the app
+   cannot see what you type.
 
-Значок клавиатуры появится в строке меню. Raskladka будет запускаться сама при входе в систему.
+The keyboard icon appears in the menu bar. Raskladka starts by itself when you log in.
 
-## Установить на Windows
+## Install on Windows
 
-1. Запусти `Raskladka-Setup-….exe`. Если Windows покажет «Windows защитила ваш компьютер» —
-   **«Подробнее» → «Выполнить в любом случае»**.
-2. «Далее» → «Готово». Права администратора и интернет не нужны.
+1. Run `Raskladka-Setup-….exe`. If Windows shows "Windows protected your PC" —
+   **More info → Run anyway**.
+2. Next → Finish. No administrator rights and no internet needed.
 
-Значок появится справа внизу, у часов (может быть спрятан под стрелкой ˄). Raskladka будет запускаться
-сама при входе в Windows.
+The icon appears at the bottom right, next to the clock (it may be hidden under the ˄ arrow). Raskladka
+starts by itself when you sign in to Windows.
 
-## Обновить
+## Update
 
-- **Mac:** выйди из Raskladka (меню → «Выйти»), перетащи новую версию из `.dmg` в «Программы» с заменой.
-  Потом в «Универсальном доступе» удали старую запись кнопкой «−» и добавь новую «+»: программа не подписана
-  сертификатом Apple, поэтому macOS считает каждую версию новой программой.
-- **Windows:** просто запусти новый установщик — он заменит старую версию, настройки и выученные слова останутся.
+- **Mac:** quit Raskladka (menu → Quit), drag the new version from the `.dmg` to Applications and replace
+  the old one. Then in Accessibility remove the old entry with "−" and add the new one with "+": the app is
+  not signed with an Apple certificate, so macOS treats every version as a new app.
+- **Windows:** just run the new installer — it replaces the old version and keeps your settings and
+  learned words.
 
-## Удалить
+## Uninstall
 
-- **Mac:** меню → «Выйти», перетащи Raskladka из «Программ» в Корзину.
-- **Windows:** «Параметры» → «Приложения» → Raskladka → «Удалить».
+- **Mac:** menu → Quit, then drag Raskladka from Applications to the Trash.
+- **Windows:** Settings → Apps → Raskladka → Uninstall.
 
-`SHA256SUMS.txt` в каждом выпуске — контрольные суммы файлов.
+`SHA256SUMS.txt` in every release holds the checksums of the files.
 
-## Права
+## License
 
-Программа бесплатна. Внутри — словари Hunspell из проекта LibreOffice (ru_RU, en_US, en_GB) и библиотека
-WeCantSpell.Hunspell (MPL 1.1 / GPL 2.0 / LGPL 2.1).
+The app is free. It includes Hunspell dictionaries from LibreOffice (ru_RU, en_US, en_GB) and the
+WeCantSpell.Hunspell library (MPL 1.1 / GPL 2.0 / LGPL 2.1).
