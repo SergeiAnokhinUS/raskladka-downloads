@@ -4,7 +4,8 @@
 
 Typed `ghbdtn` when you meant `привет`? After the space, Raskladka fixes the word, switches the keyboard
 layout and plays a click. Like Caramba or Punto Switcher, for Mac and Windows: English ⇄ Russian.
-Works offline and never sends anything anywhere.
+Works offline and sends nothing anywhere. The only request to the internet is the one you make yourself:
+**Check for Updates…** in the menu.
 
 This repository only holds the installers.
 
@@ -13,17 +14,19 @@ This repository only holds the installers.
 - **Layout.** A word typed in the wrong layout (Russian ⇄ English) is fixed after Space or Enter, and the
   layout switches by itself.
 - **Typos.** One obvious typo is fixed: `првет` → `привет`, `ghdtn` → `привет`, `keybaord` → `keyboard`.
-- **Spaces.** Words stuck together are split (`приветкак` → `привет как`, `inthe` → `in the`), a space in
-  the wrong place is moved (`при вет` → `привет`).
+- **Context.** Looks at the neighbouring words (`у мня` → `у меня`) and leaves names, code and abbreviations
+  alone (`Дурова`, `NativeScript`, `ГОСТ`).
+- **Spaces and hyphens.** Words stuck together are split (`приветкак` → `привет как`, `inthe` → `in the`), a space in
+  the wrong place is moved (`при вет` → `привет`), a missing hyphen is put back (`както` → `как-то`).
 - **Developer vocabulary.** Knows `JSON`, `DevOps`, `kubectl`, `nginx`… and Russian IT slang:
   `задеплоить`, `фича`, `пофиксить`.
-- **My words.** The «Мои слова…» menu item takes your own words — names, brands, slang (`Йцут` becomes
+- **My words.** The “My words…” menu item takes your own words — names, brands, slang (`Йцут` becomes
   `Qwen`), words to leave alone (the login `ntcn` doesn't become «тест») and replacements (`спс` → `спасибо`).
   The lists can be saved to a file and loaded on another computer, Mac or Windows.
 - **Undo.** `Backspace` right after a fix brings back what you typed. Undo the same word twice and it is
   remembered. Double `Shift` converts the last word or the selected text by hand.
 - Click sound (several to choose from), off in chosen apps, starts at login. Everything is in the menu:
-  the keyboard icon in the menu bar (Mac) or next to the clock (Windows). The menu is in Russian.
+  the keyboard icon in the menu bar (Mac) or next to the clock (Windows). The menu is in English or Russian: as your system, or as you choose.
 
 ## Download
 
@@ -55,9 +58,15 @@ starts by itself when you sign in to Windows.
 
 ## Update
 
+From version 2.0.5 on: menu → **Check for Updates…**. Raskladka asks this page for a newer version only when
+you choose this item. If there is one, it downloads it, checks it, replaces itself and starts again. Your words
+and settings stay. On the Mac the Accessibility access should stay too; if fixes stop after an update, remove the
+old entry in Accessibility with "−" and allow access again.
+
+By hand, or from a version before 2.0.5:
+
 - **Mac:** quit Raskladka (menu → Quit), drag the new version from the `.dmg` to Applications and replace
-  the old one. Then in Accessibility remove the old entry with "−" and add the new one with "+": the app is
-  not signed with an Apple certificate, so macOS treats every version as a new app.
+  the old one. Then in Accessibility remove the old entry with "−" and add the new one with "+".
 - **Windows:** just run the new installer — it replaces the old version and keeps your settings and
   learned words.
 
