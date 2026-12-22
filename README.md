@@ -17,7 +17,8 @@ This repository only holds the installers.
 - **Context.** Looks at the neighbouring words (`у мня` → `у меня`) and leaves names, code and abbreviations
   alone (`Дурова`, `NativeScript`, `ГОСТ`).
 - **Spaces and hyphens.** Words stuck together are split (`приветкак` → `привет как`, `inthe` → `in the`), a space in
-  the wrong place is moved (`при вет` → `привет`), a missing hyphen is put back (`както` → `как-то`).
+  the wrong place is moved (`при вет` → `привет`), a missing hyphen is put back (`както` → `как-то`), a space forgotten after a comma is added
+  (`привет,как` → `привет, как`).
 - **Developer vocabulary.** Knows `JSON`, `DevOps`, `kubectl`, `nginx`… and Russian IT slang:
   `задеплоить`, `фича`, `пофиксить`.
 - **My words.** The “My words…” menu item takes your own words — names, brands, slang (`Йцут` becomes
