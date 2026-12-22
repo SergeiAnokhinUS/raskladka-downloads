@@ -81,5 +81,8 @@
 
 ## Права
 
-Программа бесплатна. Внутри — словари Hunspell из проекта LibreOffice (ru_RU, en_US, en_GB) и библиотека
+Программа бесплатна. Частоты русских слов — из
+[FrequencyWords](https://github.com/hermitdave/FrequencyWords), автор Hermit Dave (субтитры фильмов и сериалов,
+OpenSubtitles 2018), лицензия CC BY-SA 4.0. Наша таблица на их основе распространяется на тех же условиях и
+приложена к выпуску файлом `word_freq.txt`. Статистика фраз — участники Tatoeba, CC BY 2.0 FR. Ещё внутри — словари Hunspell из проекта LibreOffice (ru_RU, en_US, en_GB) и библиотека
 WeCantSpell.Hunspell (MPL 1.1 / GPL 2.0 / LGPL 2.1).

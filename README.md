@@ -79,5 +79,8 @@ By hand, or from a version before 2.0.5:
 
 ## License
 
-The app is free. It includes Hunspell dictionaries from LibreOffice (ru_RU, en_US, en_GB) and the
+The app is free. The Russian word frequencies come from
+[FrequencyWords](https://github.com/hermitdave/FrequencyWords) by Hermit Dave (film and TV subtitles,
+OpenSubtitles 2018), CC BY-SA 4.0. Our table made from them is under the same license and is attached to the
+release as `word_freq.txt`. Phrase statistics: Tatoeba contributors, CC BY 2.0 FR. The app also includes Hunspell dictionaries from LibreOffice (ru_RU, en_US, en_GB) and the
 WeCantSpell.Hunspell library (MPL 1.1 / GPL 2.0 / LGPL 2.1).
