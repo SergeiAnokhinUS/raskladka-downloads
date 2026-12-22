@@ -16,9 +16,9 @@ This repository only holds the installers.
 - **Typos.** One obvious typo is fixed: `првет` → `привет`, `ghdtn` → `привет`, `keybaord` → `keyboard`.
 - **Context.** Looks at the neighbouring words (`у мня` → `у меня`) and leaves names, code and abbreviations
   alone (`Дурова`, `NativeScript`, `ГОСТ`).
-- **Suggestions (Mac).** When it is not sure, it asks: the word is marked and up to three variants stand under the line.
-  `Tab` takes the first one, `⌥1`–`⌥3` any of them, `Esc` leaves the word alone. Also for a right word in the wrong form:
-  `ваши участник` → `участники`. Your answers are remembered on this Mac only.
+- **Suggestions.** When it is not sure, it asks: the word is marked and up to three variants stand under the line.
+  `Tab` takes the first one, `⌥1`–`⌥3` (on Windows `Alt+1`–`Alt+3`) any of them, `Esc` leaves the word alone. Also for a
+  right word in the wrong form: `ваши участник` → `участники`. Your answers are remembered on this computer only.
 - **Spaces and hyphens.** Words stuck together are split (`приветкак` → `привет как`, `inthe` → `in the`), a space in
   the wrong place is moved (`при вет` → `привет`), a missing hyphen is put back (`както` → `как-то`), a space forgotten after a comma is added
   (`привет,как` → `привет, как`), a space before a comma or a full stop is removed (`привет , как` → `привет, как`).
@@ -87,5 +87,5 @@ By hand, or from a version before 2.0.5:
 The app is free. The Russian word frequencies come from
 [FrequencyWords](https://github.com/hermitdave/FrequencyWords) by Hermit Dave (film and TV subtitles,
 OpenSubtitles 2018), CC BY-SA 4.0. Our table made from them is under the same license and is attached to the
-release as `word_freq.txt`. Phrase statistics: Tatoeba contributors, CC BY 2.0 FR. Forms of Russian words (Mac): [OpenCorpora](https://opencorpora.org/), CC BY-SA 3.0, unchanged files of the [pymorphy3-dicts-ru](https://pypi.org/project/pymorphy3-dicts-ru/) package. The app also includes Hunspell dictionaries from LibreOffice (ru_RU, en_US, en_GB) and the
+release as `word_freq.txt`. Phrase statistics: Tatoeba contributors, CC BY 2.0 FR. Forms of Russian words: [OpenCorpora](https://opencorpora.org/), CC BY-SA 3.0, unchanged files of the [pymorphy3-dicts-ru](https://pypi.org/project/pymorphy3-dicts-ru/) package. The app also includes Hunspell dictionaries from LibreOffice (ru_RU, en_US, en_GB) and the
 WeCantSpell.Hunspell library (MPL 1.1 / GPL 2.0 / LGPL 2.1).
