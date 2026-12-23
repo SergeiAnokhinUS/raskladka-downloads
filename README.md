@@ -22,6 +22,8 @@ This repository only holds the installers.
 - **Spaces and hyphens.** Words stuck together are split (`приветкак` → `привет как`, `inthe` → `in the`), a space in
   the wrong place is moved (`при вет` → `привет`), a missing hyphen is put back (`както` → `как-то`), a space forgotten after a comma is added
   (`привет,как` → `привет, как`), a space before a comma or a full stop is removed (`привет , как` → `привет, как`).
+- **Commas in Russian text.** `хотел прийти но` → `хотел прийти, но`, `знаю что делать` → `знаю, что делать`: before «но», «а», «поэтому»,
+  «потому что», «что», «чтобы», «который». Other commas are up to you.
 - **Capital letters.** `ПРивет` → `Привет`, `HEllo` → `Hello`, and `пРИВЕТ` with Caps Lock on → `Привет`.
 - **Developer vocabulary.** Knows `JSON`, `DevOps`, `kubectl`, `nginx`… and Russian IT slang:
   `задеплоить`, `фича`, `пофиксить`.
